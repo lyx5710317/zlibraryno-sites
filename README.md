@@ -6,13 +6,16 @@
 
 ## 已核验站点
 
-更新日期 **2026-12-27** · 已核验 **3** 个地址 · 有效期至 **2027-03-12 00:00 UTC**
+更新日期 **2026-12-27** · 已核验 **6** 个地址 · 有效期至 **2027-03-12 00:00 UTC**
 
 | 顺序 | 站点首页 | 最近复核日期 |
 | --- | --- | --- |
 | 推荐 | [https://zh.z-library.sk](https://zh.z-library.sk) | 2026-12-12 |
 | 备用 1 | [https://z-lib.sk](https://z-lib.sk) | 2026-12-12 |
 | 备用 2 | [https://tw.fuckanthropic.ru](https://tw.fuckanthropic.ru) | 2026-12-27 |
+| 备用 3 | [https://z-library.im](https://z-library.im) | 2026-12-27 |
+| 备用 4 | [https://z-lib.fm](https://z-lib.fm) | 2026-12-27 |
+| 备用 5 | [https://z-library.sk](https://z-library.sk) | 2026-12-27 |
 
 <!-- verified-sites:end -->
 

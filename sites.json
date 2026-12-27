@@ -1,6 +1,7 @@
 {
   "manifest": {
-    "version": 3,
+    "version": 4,
+    "updatedAt": "2026-12-27",
     "expiresAt": "2027-03-12",
     "sites": [
       {
@@ -21,8 +22,29 @@
         "source": "https://github.com/lyx5710317/zlibraryno-sites/blob/main/README.md#manual-review",
         "reviewMethod": "manual",
         "reviewedAt": "2026-12-27"
+      },
+      {
+        "origin": "https://z-library.im",
+        "status": "verified",
+        "source": "https://github.com/lyx5710317/zlibraryno-sites/blob/main/README.md#manual-review",
+        "reviewMethod": "manual",
+        "reviewedAt": "2026-12-27"
+      },
+      {
+        "origin": "https://z-lib.fm",
+        "status": "verified",
+        "source": "https://github.com/lyx5710317/zlibraryno-sites/blob/main/README.md#manual-review",
+        "reviewMethod": "manual",
+        "reviewedAt": "2026-12-27"
+      },
+      {
+        "origin": "https://z-library.sk",
+        "status": "verified",
+        "source": "https://github.com/lyx5710317/zlibraryno-sites/blob/main/README.md#manual-review",
+        "reviewMethod": "manual",
+        "reviewedAt": "2026-12-27"
       }
     ]
   },
-  "signature": "wJbyeDzmSNB9eyCHAuc7Mx9lLej4jhz1C5Oan2angXvz2D0nGyhWHkAdnOH6hv+1t/AybWMj5Nal5QERCPIPBA=="
+  "signature": "G2YZmjzRO9kvlEvSNSJqL6RIpxzDrFJbIA/5G937sDZ2qxSyz6XC3KSuxcEzHvqkMYM6vzNN+lC7znkgmqeIAg=="
 }
