@@ -1,12 +1,12 @@
 # ZlibraryNo 站点名单
 
-这里维护 [ZlibraryNo](https://github.com/lyx5710317/zlibrary-no-public) 的公开站点申请和签名名单。**[申请核验地址](https://github.com/lyx5710317/zlibraryno-sites/issues/new?template=site-review.md)** · [已提交的申请](https://github.com/lyx5710317/zlibraryno-sites/issues) · [名单](sites.json) · [版本历史](https://github.com/lyx5710317/zlibraryno-sites/commits/main/sites.json)
+这里维护 [ZlibraryNo](https://github.com/lyx5710317/zlibrary-no-public) 的公开站点申请和签名名单。**[申请核验地址](https://github.com/lyx5710317/zlibraryno-sites/issues/new?template=site-review.md)** · [已提交的申请](https://github.com/lyx5710317/zlibraryno-sites/issues) · [名单](sites.json) · [更新历史](https://github.com/lyx5710317/zlibraryno-sites/commits/main/sites.json)
 
 <!-- verified-sites:start -->
 
 ## 已核验站点
 
-名单 **v3** · 已核验 **3** 个地址 · 有效期至 **2027-03-12 00:00 UTC**
+更新日期 **2026-12-27** · 已核验 **3** 个地址 · 有效期至 **2027-03-12 00:00 UTC**
 
 | 顺序 | 站点首页 | 最近复核日期 |
 | --- | --- | --- |
@@ -34,4 +34,4 @@
 
 ## 维护记录
 
-v2 迁移了原 v1 的两条记录，沿用原审核日期、依据和有效期。后续每次发布对应一次 Git 提交，恢复历史名单也必须形成更高版本并重新审核。签名私钥和管理员备注不在公共仓库中。
+2026-12-27 迁移了原名单的两条记录，沿用原审核日期、依据和有效期。更新日期按 UTC 记录，单个站点的核验日期单独列出。同一天多次发布可在更新历史中按提交时间区分，恢复历史名单也必须重新审核并签名发布。签名私钥和管理员备注不在公共仓库中。
