@@ -1,21 +1,28 @@
 {
   "manifest": {
-    "version": 2,
+    "version": 3,
     "expiresAt": "2027-03-12",
     "sites": [
       {
         "origin": "https://zh.z-library.sk",
         "status": "verified",
-        "reviewedAt": "2026-12-12",
-        "source": "https://meledee.com/2025/04/4631.html"
+        "source": "https://meledee.com/2025/04/4631.html",
+        "reviewedAt": "2026-12-12"
       },
       {
         "origin": "https://z-lib.sk",
         "status": "verified",
-        "reviewedAt": "2026-12-12",
-        "source": "https://mastodon.social/@Z_Lib_official/115982676684123606"
+        "source": "https://mastodon.social/@Z_Lib_official/115982676684123606",
+        "reviewedAt": "2026-12-12"
+      },
+      {
+        "origin": "https://tw.fuckanthropic.ru",
+        "status": "verified",
+        "source": "https://github.com/lyx5710317/zlibraryno-sites/blob/main/README.md#manual-review",
+        "reviewMethod": "manual",
+        "reviewedAt": "2026-12-27"
       }
     ]
   },
-  "signature": "GYfDoFyT3dRd4Yg5u5J98x2q027wrs7zfb3DaFeaWVyJveH9C492UpIVAL6AI629ZjTy+EcC04dGGU3Z6zN+Dg=="
+  "signature": "wJbyeDzmSNB9eyCHAuc7Mx9lLej4jhz1C5Oan2angXvz2D0nGyhWHkAdnOH6hv+1t/AybWMj5Nal5QERCPIPBA=="
 }
