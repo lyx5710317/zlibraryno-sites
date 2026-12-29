@@ -8,15 +8,15 @@
 
 更新日期 **2026-12-29** · 已核验 **7** 个地址 · 有效期至 **2027-03-12 00:00 UTC**
 
-| 顺序 | 站点首页 | 最近复核日期 |
-| --- | --- | --- |
-| 推荐 | [https://zh.z-library.sk](https://zh.z-library.sk) | 2026-12-12 |
-| 备用 1 | [https://z-lib.sk](https://z-lib.sk) | 2026-12-12 |
-| 备用 2 | [https://tw.fuckanthropic.ru](https://tw.fuckanthropic.ru) | 2026-12-27 |
-| 备用 3 | [https://z-library.im](https://z-library.im) | 2026-12-27 |
-| 备用 4 | [https://z-library.sk](https://z-library.sk) | 2026-12-27 |
-| 备用 5 | [https://zh.declaude.ru](https://zh.declaude.ru) | 2026-12-28 |
-| 备用 6 | [https://zh.merry101.ru](https://zh.merry101.ru) | 2026-12-29 |
+| 推荐顺序 | 站点首页 | 类型 | 最近复核日期 |
+| --- | --- | --- | --- |
+| 推荐 | [https://zh.z-library.sk](https://zh.z-library.sk) | 镜像站 | 2026-12-29 |
+| 备用 | [https://z-lib.sk](https://z-lib.sk) | 主站 | 2026-12-29 |
+| 备用 | [https://tw.fuckanthropic.ru](https://tw.fuckanthropic.ru) | 跳转入口 | 2026-12-29 |
+| 备用 | [https://z-library.im](https://z-library.im) | 待分类 | 2026-12-29 |
+| 备用 | [https://z-library.sk](https://z-library.sk) | 待分类 | 2026-12-29 |
+| 备用 | [https://zh.declaude.ru](https://zh.declaude.ru) | 镜像站 | 2026-12-29 |
+| 备用 | [https://zh.merry101.ru](https://zh.merry101.ru) | 跳转入口 | 2026-12-29 |
 
 <!-- verified-sites:end -->
 
