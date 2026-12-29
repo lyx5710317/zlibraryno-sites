@@ -1,7 +1,7 @@
 {
   "manifest": {
-    "version": 5,
-    "updatedAt": "2026-12-28",
+    "version": 6,
+    "updatedAt": "2026-12-29",
     "expiresAt": "2027-03-12",
     "sites": [
       {
@@ -50,8 +50,15 @@
         "source": "https://github.com/lyx5710317/zlibraryno-sites/blob/main/README.md#manual-review",
         "reviewMethod": "manual",
         "reviewedAt": "2026-12-28"
+      },
+      {
+        "origin": "https://zh.merry101.ru",
+        "status": "verified",
+        "source": "https://github.com/lyx5710317/zlibraryno-sites/blob/main/README.md#manual-review",
+        "reviewMethod": "manual",
+        "reviewedAt": "2026-12-29"
       }
     ]
   },
-  "signature": "XKpcDmJMsql/w0vNi4frMPSNsgdb7mvXoXioGAek4TyM9vAObmgj/or6b6YGF6RkIColVInLDR7BeFEQmxyUAQ=="
+  "signature": "+yBvNUvXZwSYwC7wcC15K+z+ZXFZ2GN9PjpuCN8yZR3m6/5jcMuYg1U02z8cQCh6niC71wEOLSwqhuFkNt7WDQ=="
 }
